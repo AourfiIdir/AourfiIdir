@@ -1,4 +1,5 @@
-# 🏄‍♂️ White Crow
+![crow-it-is-white-icon-vector](https://github.com/user-attachments/assets/d5c28bd9-9df8-4921-991d-da8f4076d347)
+# White Crow
 
 **`Computer Science student`**
 
