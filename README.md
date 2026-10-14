@@ -1,10 +1,9 @@
-![crow-it-is-white-icon-vector](https://github.com/user-attachments/assets/d5c28bd9-9df8-4921-991d-da8f4076d347)
 # White Crow
+<img width="400" height="225" alt="WhiteCrowGif" margin="200" src="https://github.com/user-attachments/assets/e88fc655-30b0-4060-a6ae-8624cd3f9d0d" />
 
-**`Computer Science student`**
-
+**`Computer Science student`** 
 Becoming less stupid every day
-  
+> Feel free to contribute to my project
 ---
 
 ### 🧰 Languages and Tools
